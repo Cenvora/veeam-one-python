@@ -1,6 +1,6 @@
 <h1 align="center">
 <br>
-<img src="https://raw.githubusercontent.com/Cenvora/veeam-one/main/media/Veeam_logo_2024_RGB_main_20.png"
+<img src="https://raw.githubusercontent.com/Cenvora/veeam-one-python/main/media/Veeam_logo_2024_RGB_main_20.png"
      alt="Veeam Logo"
      height="100">
 <br>
@@ -60,7 +60,7 @@ folder layout automatically.
 Clone the repository and install dependencies:
 
 ```sh
-git clone https://github.com/Cenvora/veeam-one.git
+git clone https://github.com/Cenvora/veeam-one-python.git
 cd veeam-one
 pip install -e .
 ```

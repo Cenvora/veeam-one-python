@@ -12,7 +12,7 @@ Security fixes are made on the latest release only. Please update before reporti
 ## Reporting a Vulnerability
 
 Please report vulnerabilities privately through GitHub:
-[**Report a vulnerability**](https://github.com/Cenvora/veeam-one/security/advisories/new)
+[**Report a vulnerability**](https://github.com/Cenvora/veeam-one-python/security/advisories/new)
 (Security tab → *Report a vulnerability*). Please don't open a public issue for a security
 problem.
 
