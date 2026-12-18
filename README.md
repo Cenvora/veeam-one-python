@@ -8,6 +8,9 @@
 Veeam ONE Python API Wrapper
 </h1>
 
+> [!IMPORTANT]
+> **This repository is archived.** The SDK now lives in [Cenvora/veeam-one](https://github.com/Cenvora/veeam-one): one Rust core with Python and Go wrappers. The `veeam-one` package on PyPI is published from there from 1.0.0 on (`pip install -U veeam-one`); the 0.x releases came from this repository.
+
 <h4 align="center">
 Python package for interacting with the Veeam ONE REST API
 </h4>
